@@ -1,0 +1,26 @@
+[
+    {
+        "nama": "Nasi Goreng",
+        "harga": 15000
+    },
+    {
+        "nama": "Mie Ayam",
+        "harga": 12000
+    },
+    {
+        "nama": "Sate Ayam",
+        "harga": 20000
+    },
+    {
+        "nama": "Bakso",
+        "harga": 10000
+    },
+    {
+        "nama": "Es Teh",
+        "harga": 5000
+    },
+    {
+        "nama": "Es Jeruk",
+        "harga": 7000
+    }
+]

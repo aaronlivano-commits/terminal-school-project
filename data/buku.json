@@ -1,0 +1,44 @@
+[
+    {
+        "id": "B001",
+        "judul": "Laskar Pelangi",
+        "penulis": "Andrea Hirata",
+        "tahun": 2005,
+        "status": "Tersedia"
+    },
+    {
+        "id": "B002",
+        "judul": "Bumi",
+        "penulis": "Tere Liye",
+        "tahun": 2014,
+        "status": "Tersedia"
+    },
+    {
+        "id": "B003",
+        "judul": "Bumi Manusia",
+        "penulis": "Aaron Ganteng",
+        "tahun": "2026",
+        "status": "Tersedia"
+    },
+    {
+        "id": "B004",
+        "judul": "Puding Coklat Pak Hambali",
+        "penulis": "Mas Amba",
+        "tahun": "2020",
+        "status": "Tersedia"
+    },
+    {
+        "id": "B005",
+        "judul": "Laba Laba Tanah Sunda",
+        "penulis": "Rusdi dkk",
+        "tahun": "2020",
+        "status": "Tersedia"
+    },
+    {
+        "id": "B006",
+        "judul": "1984",
+        "penulis": "George Orwell",
+        "tahun": "2000",
+        "status": "Tersedia"
+    }
+]
